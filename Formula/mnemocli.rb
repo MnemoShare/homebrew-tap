@@ -11,7 +11,7 @@ class Mnemocli < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/MnemoShare/releases/releases/download/v0.23.7/mnemocli_0.23.7_darwin_amd64.tar.gz"
-      sha256 "df699b2ea773d65491f412f5a7de3e24e7107e2c4cbae63d6e7fc19a694ebcf4"
+      sha256 "8dc7f39a9cda077b35221c651263abc1aaec2a2e68e28f3890e2cfa33ee94833"
 
       define_method(:install) do
         bin.install "mnemocli"
@@ -19,7 +19,7 @@ class Mnemocli < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/MnemoShare/releases/releases/download/v0.23.7/mnemocli_0.23.7_darwin_arm64.tar.gz"
-      sha256 "8f73f59bc04c06cbd5fe761d3f316339affb203b869d5990b34907ff6376197c"
+      sha256 "f86d7444cdc8ed014c6a1c83d13d1ec55d732e08c9cfe6b11ccbd1ede75724df"
 
       define_method(:install) do
         bin.install "mnemocli"

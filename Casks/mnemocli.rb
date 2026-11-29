@@ -1,12 +1,12 @@
 cask "mnemocli" do
-  version "0.23.6"
+  version "0.23.7"
 
   on_arm do
-    sha256 "ee9006265e0f8bc51d3ca696290300e49a40b52652e56207ed0179fa2ae64084"
+    sha256 "ac712a6db5db63e389efb577a2cc3ca39e714d0467612c5ea185c265dcbac6d8"
     url "https://github.com/MnemoShare/releases/releases/download/v#{version}/MnemoCLI_#{version}_darwin_arm64.zip"
   end
   on_intel do
-    sha256 "21bccff9e066f426e205f774fc7fa2f4903b568c1091a972d678c5538a610e31"
+    sha256 "501b8e3428de3676a7143e90baad59538fba677c5e6bd07651e0b91fe13d27e5"
     url "https://github.com/MnemoShare/releases/releases/download/v#{version}/MnemoCLI_#{version}_darwin_amd64.zip"
   end
 
