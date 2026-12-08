@@ -5,21 +5,21 @@
 class Mnemocli < Formula
   desc "MnemoShare CLI - HIPAA-compliant secure file transfer"
   homepage "https://github.com/mnemoshare/mnemoshare"
-  version "0.23.9"
+  version "0.23.10"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.9/mnemocli_0.23.9_darwin_amd64.tar.gz"
-      sha256 "34be0f345d2dca9b9e4eba38551e17ebec73f55e2b14835f0363348e9aa9af67"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.10/mnemocli_0.23.10_darwin_amd64.tar.gz"
+      sha256 "476cb41bba3b658be531754d7bed9a0a13b6340e2c00a740885fc259f5c448be"
 
       define_method(:install) do
         bin.install "mnemocli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.9/mnemocli_0.23.9_darwin_arm64.tar.gz"
-      sha256 "4d69773cda6e02f2166f157caf3a13b4bd98fe4f1e7d90f88586980b52ed0979"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.10/mnemocli_0.23.10_darwin_arm64.tar.gz"
+      sha256 "71137721b83b0f8c6012966856aed59f2140f7dae4587a14b30cc41bf9e18336"
 
       define_method(:install) do
         bin.install "mnemocli"
@@ -29,15 +29,15 @@ class Mnemocli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.9/mnemocli_0.23.9_linux_amd64.tar.gz"
-      sha256 "066a59c5d90491bed7de62e26927146a0c2f9b202d29cf282a38078742fa498d"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.10/mnemocli_0.23.10_linux_amd64.tar.gz"
+      sha256 "68603f87178d26164da13a7c8a98aa200be12ea25e612e714650fb951b5aa17a"
       define_method(:install) do
         bin.install "mnemocli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.9/mnemocli_0.23.9_linux_arm64.tar.gz"
-      sha256 "8bc416f32bf0ab3929edd8dcf219d27fa7b3a604f20a00b6d7e766fc966dba0a"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.10/mnemocli_0.23.10_linux_arm64.tar.gz"
+      sha256 "f424cc15fa46a33e968ff3558c208995a8605bf93d83cd217a432d972861daf3"
       define_method(:install) do
         bin.install "mnemocli"
       end
