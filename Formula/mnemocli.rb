@@ -5,21 +5,21 @@
 class Mnemocli < Formula
   desc "MnemoShare CLI - HIPAA-compliant secure file transfer"
   homepage "https://github.com/mnemoshare/mnemoshare"
-  version "0.23.12"
+  version "0.23.14"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.12/mnemocli_0.23.12_darwin_amd64.tar.gz"
-      sha256 "04ee39fe56242a7d2717a5a3245a2f0232575615f09eaab128118172ad1d2001"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.14/mnemocli_0.23.14_darwin_amd64.tar.gz"
+      sha256 "2aac565f3885f72aab9aba85051490eca5414fd465536cffc19e5907d36ce7e2"
 
       define_method(:install) do
         bin.install "mnemocli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.12/mnemocli_0.23.12_darwin_arm64.tar.gz"
-      sha256 "fb304021066ffa3df14a3fed72b7c04072d1622efeff282ca9b73a1a90e4ce23"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.14/mnemocli_0.23.14_darwin_arm64.tar.gz"
+      sha256 "9784636cad7cd370a85a2f1eeedd429963932f4aebc182a01762d6fbbd7ce242"
 
       define_method(:install) do
         bin.install "mnemocli"
@@ -29,15 +29,15 @@ class Mnemocli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.12/mnemocli_0.23.12_linux_amd64.tar.gz"
-      sha256 "b78ad6549f77a3a49a7e9b063053a17eba3a88a1d3480a290072dd7e3d9168b6"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.14/mnemocli_0.23.14_linux_amd64.tar.gz"
+      sha256 "b0457caca3d14df77cda35b8374c378497e2e36a7c83fcdf17f592851cd162d9"
       define_method(:install) do
         bin.install "mnemocli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/MnemoShare/releases/releases/download/v0.23.12/mnemocli_0.23.12_linux_arm64.tar.gz"
-      sha256 "824fdfee91e7cb790abb3c05cc3d1953539e01a638e1396c6bde266e93d6bfdb"
+      url "https://github.com/MnemoShare/releases/releases/download/v0.23.14/mnemocli_0.23.14_linux_arm64.tar.gz"
+      sha256 "567de8ce48651a9b263325dfe6970830cd73aa80cdb3d5e74d28f2ee9af7cb4f"
       define_method(:install) do
         bin.install "mnemocli"
       end
@@ -45,7 +45,7 @@ class Mnemocli < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       On macOS this formula installs a bare binary without Secure Enclave support.
       For Secure Enclave hardware keys install the signed app instead:
         brew install --cask mnemoshare/tap/mnemocli
